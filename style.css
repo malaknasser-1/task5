@@ -1,0 +1,78 @@
+
+ body {
+    margin: 0;
+    background-color: pink;
+}
+.nav1 {
+ background-color: #ffe4e8;
+    padding: 15px 0;
+}
+.nav2 {
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+    gap: 30px;                 
+}
+
+.nav2 h3 {
+    color: palevioletred;
+    font-family: Arial;
+}
+
+ .content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+
+.text {
+    max-width: 400px;
+}
+.text h2{
+font-size: 297%;
+    color: #a23051;
+    font-family: cursive;
+}
+.text h4{
+font-size: 174%;
+    color: #9c2543;
+    margin-top: -10%;
+}
+.text button{
+    border-radius: 33px;
+    font-size: 173%;
+    background-color: #a23051;
+    color: #ffe4e8;
+    height: 58px;
+}
+
+.car {
+    display: flex;
+    justify-content: space-between; 
+    gap: 20px; 
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;            
+    background-color: #ffe4e8;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.card img {
+       width: 64%;
+    height: 224px;
+
+}
+
+.card h3 {
+    font-family: cursive;
+       color: #a23051;
+    text-align: center;
+}
